@@ -1483,6 +1483,9 @@ odm/firmware/tp/vw/vnd_touch_project_config.xml
 odm/firmware/tp/vw/vnd_touch_scene_config_main.xml
 odm/firmware/tp/vw/vnd_tp_fw_main.bin
 
+# Vibrator
+odm/lib64/libsivibrator.so:vendor/lib64/libsivibrator.so
+
 # Vibration effects
 odm/etc/wave_lib/F0/WAVE_MMAP.txt
 odm/etc/wave_lib/F0/wave_he_short_f0_162_0.bin
