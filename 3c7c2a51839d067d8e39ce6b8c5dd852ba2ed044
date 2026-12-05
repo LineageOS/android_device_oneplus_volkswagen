@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52df7422_2c524262",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1366,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-05T19:31:42Z",
+      "side": 1,
+      "message": "Trim to your needs",
+      "revId": "3c7c2a51839d067d8e39ce6b8c5dd852ba2ed044",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45e87258_79ce7b8f",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1534,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-05T19:31:42Z",
+      "side": 1,
+      "message": "Trim down to what you need.",
+      "revId": "3c7c2a51839d067d8e39ce6b8c5dd852ba2ed044",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
