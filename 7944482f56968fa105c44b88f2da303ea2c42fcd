@@ -16,6 +16,24 @@
       "message": "Remove",
       "revId": "7944482f56968fa105c44b88f2da303ea2c42fcd",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c2715ce_4dc31d43",
+        "filename": "BoardConfig.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-05T21:46:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c0e2a76_dabfcc2d",
+      "revId": "7944482f56968fa105c44b88f2da303ea2c42fcd",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
