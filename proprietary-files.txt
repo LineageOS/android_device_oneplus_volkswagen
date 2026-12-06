@@ -2,11 +2,11 @@
 ## are from OnePlus Nord 6 (CPH2793_16.0.5.1200(EX01)).
 
 # ACDB
-odm/etc/acdbdata/acdb_cal.acdb:vendor/etc/acdbdata/tuna_mtp/acdb_cal.acdb
 odm/etc/acdbdata/FTM/acdb_cal.acdb
 odm/etc/acdbdata/MOS/acdb_cal.acdb
 odm/etc/acdbdata/VDF/acdb_cal.acdb
 odm/etc/acdbdata/Audio_Parameter_Version.txt
+odm/etc/acdbdata/acdb_cal.acdb:vendor/etc/acdbdata/tuna_mtp/acdb_cal.acdb
 odm/etc/acdbdata/up_ve_enpuv5_ha.eai
 odm/etc/acdbdata/up_ve_enpuv5_hh.eai
 
@@ -114,8 +114,8 @@ odm/etc/spatializer/SPK_MOVIE_lvl6.bin
 odm/etc/spatializer/SPK_MOVIE_lvl7.bin
 odm/etc/spatializer/SPK_MOVIE_lvl8.bin
 odm/etc/spatializer/SPK_MOVIE_lvl9.bin
-odm/lib64/libMNN.so
 odm/lib64/soundfx/libOplusSpatializerAidl.so
+odm/lib64/libMNN.so
 odm/lib64/liboplus_audiox.so
 
 # Camera
@@ -758,7 +758,6 @@ odm/lib64/libAncSegmentSdk.so
 odm/lib64/libBasicTonePhoto.so
 odm/lib64/libBokehPre.so
 odm/lib64/libCS.so
-odm/lib64/libSpecRecon.so
 odm/lib64/libCaptureBokeh.so
 odm/lib64/libDocRectification.so
 odm/lib64/libEIS.so
@@ -783,6 +782,7 @@ odm/lib64/libOplusPDCore.so
 odm/lib64/libOpo_awb.so
 odm/lib64/libPDParamParser.so
 odm/lib64/libRedeyeReduce.so
+odm/lib64/libSpecRecon.so
 odm/lib64/libSuperRaw.so
 odm/lib64/libUpScale.so
 odm/lib64/libWaterMark.so
@@ -1402,7 +1402,6 @@ vendor/lib64/sensors.qsh.so
 
 # Sensors config
 my_product/etc/fusionlight_profile/fusionlight_Main_1_3.json:odm/etc/fusionlight_profile/fusionlight_Main_1_3.json
-odm/etc/sensor/config/vw_qrd_ois_system.json
 odm/etc/sensor/config/bonito_mtp_alsps.json
 odm/etc/sensor/config/bonito_mtp_alsps_hw_tcs3720.json
 odm/etc/sensor/config/bonito_mtp_freefall.json
@@ -1422,6 +1421,7 @@ odm/etc/sensor/config/oplus_gyro_cal_0.json
 odm/etc/sensor/config/oplus_mag_fusion_v2.json
 odm/etc/sensor/config/oplus_pedometer_minute.json
 odm/etc/sensor/config/oplus_rotv.json
+odm/etc/sensor/config/vw_qrd_ois_system.json
 odm/etc/sensor/config/vw_qrd_ois_system.json
 odm/etc/sensor/sensor_config.json
 vendor/etc/sensors/config/bonito_bu52053nvx_0.json
@@ -1482,7 +1482,6 @@ odm/firmware/tp/vw/vnd_touch_scene_config_main.xml
 odm/firmware/tp/vw/vnd_tp_fw_main.bin
 
 # Vibration effects
-odm/etc/lra_model_0.conf
 odm/etc/wave_lib/F0/WAVE_MMAP.txt
 odm/etc/wave_lib/F0/wave_he_short_f0_162_0.bin
 odm/etc/wave_lib/F0/wave_he_short_f0_162_1.bin
@@ -1514,6 +1513,7 @@ odm/etc/wave_lib/F4/wave_he_short_f0_178_2.bin
 odm/etc/wave_lib/F4/wave_he_short_f0_178_3.bin
 odm/etc/wave_lib/F4/wave_he_short_f0_178_4.bin
 odm/etc/wave_lib/F_MMAP.txt
+odm/etc/lra_model_0.conf
 
 # Vibrator firmware
 odm/firmware/aw8697_haptic.bin
@@ -1524,16 +1524,16 @@ odm/firmware/aw8697_haptic_170_soft.bin
 vendor/firmware/vpu30_2v.mbn
 
 # WiFi
-odm/etc/wifi/bin_version
-odm/etc/wifi/cnss_diag_always_on.conf
-odm/etc/wifi/cnss_diag.conf
 odm/etc/wifi/peach/regdb.bin
 odm/etc/wifi/peach/regdb_version
-odm/etc/wifi/qms_log_config
-odm/etc/wifi/sar-vendor-cmd.xml
 odm/etc/wifi/wcn7750/bdwlan.b0e
 odm/etc/wifi/wcn7750/bdwlan.b0i
 odm/etc/wifi/wcn7750/regdb.bin
+odm/etc/wifi/bin_version
+odm/etc/wifi/cnss_diag.conf
+odm/etc/wifi/cnss_diag_always_on.conf
+odm/etc/wifi/qms_log_config
+odm/etc/wifi/sar-vendor-cmd.xml
 odm/etc/wifi/wifisar.cfg
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
 
