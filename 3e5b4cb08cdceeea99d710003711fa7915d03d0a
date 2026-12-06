@@ -16,6 +16,24 @@
       "message": "Missing comments",
       "revId": "3e5b4cb08cdceeea99d710003711fa7915d03d0a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e99aca9a_a7fb6013",
+        "filename": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 35436
+      },
+      "writtenOn": "2026-12-06T07:45:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03ce6ae8_0eaca17e",
+      "revId": "3e5b4cb08cdceeea99d710003711fa7915d03d0a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
