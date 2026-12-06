@@ -16,6 +16,24 @@
       "message": "Unless volkswagen CN has different config?",
       "revId": "41ff30e5142cffea27d92cf3baebc5ffe9f13bb5",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2516a193_943499bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35436
+      },
+      "writtenOn": "2026-12-06T16:19:53Z",
+      "side": 1,
+      "message": "https://github.com/Oneplus-Nord6-development/android_device_oneplus_volkswagenc/commit/f20459183c79527a0e4c191685af062675d72374 \n\nFor chinese variant we need this (I will be making seperate for it tho as it dont boot with IN/EU/GLO blobs)",
+      "parentUuid": "d7ca30ac_86bce7ab",
+      "revId": "41ff30e5142cffea27d92cf3baebc5ffe9f13bb5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
