@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0fc0008_0f3adeab",
+        "filename": "device.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-06T14:36:46Z",
+      "side": 1,
+      "message": "Target",
+      "range": {
+        "startLine": 40,
+        "startChar": 20,
+        "endLine": 40,
+        "endChar": 30
+      },
+      "revId": "df3d63ec4a4a7fda285a96eeef06531025bb9156",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
